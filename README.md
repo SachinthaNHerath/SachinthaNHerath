@@ -10,10 +10,20 @@ I’m the founder of **NagaByte Technologies**, a two-person team in Kandy, Sri 
 
 A three-wheeler parts shop in Mahiyanganaya needed to handle online orders alongside counter sales. I connected its ordering website to the inventory and billing system so staff could manage both in the shop.
 
-| Point of sale and inventory | [Online spare parts store ↗](https://ranasinghemotors.lk/) |
-| --- | --- |
-| ![Stock levels, invoice items and payment controls](assets/ranasinghe-pos.jpg) | [![Ranasinghe Motors storefront](assets/ranasinghemotors-web.png)](https://ranasinghemotors.lk/) |
-| Staff can check stock, add parts to a bill, record payments and print receipts. | Customers can browse spare parts, place an order and track it online. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<img width="100%" src="assets/ranasinghe-pos.jpg" alt="Stock levels, invoice items and payment controls">
+<h3>Point of sale and inventory</h3>
+<p>Staff can check stock, add parts to a bill, record payments and print receipts.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ranasinghemotors.lk/"><img width="100%" src="assets/ranasinghemotors-web.png" alt="Ranasinghe Motors storefront"></a>
+<h3><a href="https://ranasinghemotors.lk/">Online spare parts store ↗</a></h3>
+<p>Customers can browse spare parts, place an order and track it online.</p>
+</td>
+</tr>
+</table>
 
 **My role on site** included setting up the POS hardware and thermal printer, configuring the shop’s .lk domain and training staff at the counter.
 
