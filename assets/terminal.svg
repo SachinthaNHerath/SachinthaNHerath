@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" font-family="Consolas,Segoe UI,monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080e23"/>
+      <stop offset="55%" stop-color="#111736"/>
+      <stop offset="100%" stop-color="#1f1545"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#48f5dd"/>
+      <stop offset="50%" stop-color="#77caff"/>
+      <stop offset="100%" stop-color="#bd98ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes fadeSlide { 0% { opacity: 0.35; transform: translateX(-4px); } 18%,82% { opacity: 1; transform: translateX(0px); } 100% { opacity: 0.35; transform: translateX(-4px); } }
+    @keyframes spinRadar { to { transform: rotate(360deg); } }
+    @keyframes pulseRing { 0%,100% { transform: scale(0.95); opacity: 0.65; } 50% { transform: scale(1.06); opacity: 0.25; } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    .cline { animation: fadeSlide 6s ease-in-out infinite; }
+    #radarSweep { transform-origin: 995px 155px; animation: spinRadar 4s linear infinite; }
+    #radarPulse { transform-origin: 995px 155px; animation: pulseRing 2.4s ease-in-out infinite; }
+    #termCursor { animation: blink 1s steps(2) infinite; }
+    @media(prefers-reduced-motion:reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="330" rx="18" fill="url(#bg)" stroke="url(#borderGlow)" stroke-width="2"/>
+
+  <!-- Top Terminal Header Bar -->
+  <rect width="1200" height="44" rx="18" fill="#0d1633"/>
+  <rect y="28" width="1200" height="16" fill="#0d1633"/>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#24355e" stroke-width="1.5"/>
+  <circle cx="28" cy="22" r="6.5" fill="#ff5f56"/>
+  <circle cx="50" cy="22" r="6.5" fill="#ffbd2e"/>
+  <circle cx="72" cy="22" r="6.5" fill="#27c93f"/>
+  <text x="102" y="27" font-size="14" fill="#9fb4db" font-weight="600">sachintha@nagabyte-kandy: ~/profile.ts</text>
+  <text x="1170" y="27" text-anchor="end" font-size="13" fill="#48f5dd" font-weight="700">● READY TO DEPLOY</text>
+
+  <!-- Code Block -->
+  <g class="cline" style="animation-delay:0.1s"><text x="34" y="92" font-size="14" fill="#4b5e85">01</text><text x="64" y="92" font-size="15" font-weight="600" fill="#77caff">const<tspan fill="#e2e8f0"> sachintha = {</tspan></text></g><g class="cline" style="animation-delay:0.3s"><text x="34" y="116" font-size="14" fill="#4b5e85">02</text><text x="64" y="116" font-size="15" font-weight="600" fill="#bd98ff">  role:<tspan fill="#6ef7e0"> "Junior Software &amp; Web Dev",</tspan></text></g><g class="cline" style="animation-delay:0.5s"><text x="34" y="140" font-size="14" fill="#4b5e85">03</text><text x="64" y="140" font-size="15" font-weight="600" fill="#bd98ff">  venture:<tspan fill="#6ef7e0"> "NagaByte Technologies",</tspan></text></g><g class="cline" style="animation-delay:0.7s"><text x="34" y="164" font-size="14" fill="#4b5e85">04</text><text x="64" y="164" font-size="15" font-weight="600" fill="#bd98ff">  location:<tspan fill="#ffd480"> "Pilimathalawa, Kandy, LK",</tspan></text></g><g class="cline" style="animation-delay:0.9s"><text x="34" y="188" font-size="14" fill="#4b5e85">05</text><text x="64" y="188" font-size="15" font-weight="600" fill="#bd98ff">  coreStack:<tspan fill="#93c5fd"> ["C#", "HTML", "TypeScript", "Firebase"],</tspan></text></g><g class="cline" style="animation-delay:1.1s"><text x="34" y="212" font-size="14" fill="#4b5e85">06</text><text x="64" y="212" font-size="15" font-weight="600" fill="#bd98ff">  hardware:<tspan fill="#93c5fd"> ["POS Terminals", "Printers", "CCTV"],</tspan></text></g><g class="cline" style="animation-delay:1.3s"><text x="34" y="236" font-size="14" fill="#4b5e85">07</text><text x="64" y="236" font-size="15" font-weight="600" fill="#bd98ff">  learning:<tspan fill="#f9a8d4"> ["React", "Python", "Japanese (Datatech)"],</tspan></text></g><g class="cline" style="animation-delay:1.5s"><text x="34" y="260" font-size="14" fill="#4b5e85">08</text><text x="64" y="260" font-size="15" font-weight="600" fill="#bd98ff">  available:<tspan fill="#6ef7e0"> "Mon–Sat (Sundays: Japanese Class)"</tspan></text></g><g class="cline" style="animation-delay:1.7s"><text x="34" y="284" font-size="14" fill="#4b5e85">09</text><text x="64" y="284" font-size="15" font-weight="600" fill="#e2e8f0">};<tspan fill="#e2e8f0"></tspan></text></g>
+  <rect id="termCursor" x="96" y="272" width="10" height="18" rx="1" fill="#48f5dd"/>
+
+  <!-- Vertical Separator -->
+  <line x1="785" y1="62" x2="785" y2="308" stroke="#25365f" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- Right Panel: Live Status & Radar -->
+  <text x="995" y="74" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2.5" font-weight="700" fill="#8fa8d4">DELIVERY SCOPE</text>
+
+  <g id="radarPulse">
+    <circle cx="995" cy="155" r="64" fill="none" stroke="#48f5dd" stroke-width="1.4"/>
+  </g>
+  <circle cx="995" cy="155" r="56" fill="#0d1936" stroke="#30487a" stroke-width="1.5"/>
+  <circle cx="995" cy="155" r="36" fill="none" stroke="#30487a" stroke-width="1"/>
+  <circle cx="995" cy="155" r="16" fill="none" stroke="#30487a" stroke-width="1"/>
+  <g id="radarSweep">
+    <path d="M995 155 L995 99 A56 56 0 0 1 1043 127 Z" fill="#48f5dd" opacity="0.28"/>
+    <line x1="995" y1="155" x2="995" y2="99" stroke="#48f5dd" stroke-width="2"/>
+  </g>
+  <circle cx="995" cy="155" r="5" fill="#48f5dd"/>
+  <circle cx="1018" cy="134" r="3.5" fill="#ff7699"/>
+  <circle cx="972" cy="174" r="3.5" fill="#bd98ff"/>
+
+  <text x="995" y="246" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">End-to-End Execution</text>
+  <text x="995" y="272" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" fill="#a8bbd9">Code → .lk Domain → VPS → POS Setup</text>
+  <rect x="875" y="286" width="240" height="26" rx="13" fill="#152b4f" stroke="#48f5dd" stroke-width="1"/>
+  <text x="995" y="303" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#6ef7e0">6+ Projects · 3+ Live Deployments</text>
+</svg>

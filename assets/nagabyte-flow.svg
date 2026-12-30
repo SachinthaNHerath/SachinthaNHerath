@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="245" viewBox="0 0 1200 245" font-family="Segoe UI,Arial,sans-serif">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#080e23"/>
+      <stop offset="55%" stop-color="#131838"/>
+      <stop offset="100%" stop-color="#221447"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#162347"/>
+      <stop offset="100%" stop-color="#0d152e"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes flowRight { to { stroke-dashoffset: -48; } }
+    @keyframes flowLeft { to { stroke-dashoffset: 48; } }
+    @keyframes cardGlow { 0%,100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+    @keyframes dotBounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    .packetR { animation: flowRight 1.3s linear infinite; }
+    .packetL { animation: flowLeft 1.3s linear infinite; }
+    .glowBox1 { animation: cardGlow 3s ease-in-out infinite; }
+    .glowBox2 { animation: cardGlow 3s ease-in-out infinite 1s; }
+    .glowBox3 { animation: cardGlow 3s ease-in-out infinite 2s; }
+    .badgeFloat { animation: dotBounce 3.2s ease-in-out infinite; }
+    @media(prefers-reduced-motion:reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="245" rx="18" fill="url(#panelBg)" stroke="#273b6e" stroke-width="1.5"/>
+  <text x="36" y="38" font-size="14" font-weight="700" letter-spacing="2.5" fill="#7ff7e4">NAGABYTE ARCHITECTURE · LIVE RETAIL SYNC</text>
+  <text x="1164" y="38" text-anchor="end" font-size="13.5" fill="#b4c2e0">From Online Catalogue to Physical Receipt</text>
+
+  <!-- Animated Connecting Pipes -->
+  <line x1="340" y1="126" x2="438" y2="126" stroke="#294670" stroke-width="4" stroke-linecap="round"/>
+  <line class="packetR" x1="340" y1="122" x2="438" y2="122" stroke="#48f5dd" stroke-width="2.5" stroke-dasharray="10 14" stroke-linecap="round"/>
+  <line class="packetL" x1="340" y1="130" x2="438" y2="130" stroke="#bd98ff" stroke-width="2" stroke-dasharray="8 16" stroke-linecap="round"/>
+
+  <line x1="762" y1="126" x2="860" y2="126" stroke="#294670" stroke-width="4" stroke-linecap="round"/>
+  <line class="packetR" x1="762" y1="122" x2="860" y2="122" stroke="#48f5dd" stroke-width="2.5" stroke-dasharray="10 14" stroke-linecap="round"/>
+  <line class="packetL" x1="762" y1="130" x2="860" y2="130" stroke="#ff7699" stroke-width="2" stroke-dasharray="8 16" stroke-linecap="round"/>
+
+  <!-- Node 1: Storefront -->
+  <g transform="translate(40, 62)">
+    <rect class="glowBox1" width="300" height="148" rx="14" fill="url(#cardGrad)" stroke="#48f5dd" stroke-width="1.8"/>
+    <circle cx="32" cy="34" r="14" fill="#10364c" stroke="#48f5dd" stroke-width="1.5"/>
+    <path d="M25 34 L30 39 L39 29" fill="none" stroke="#48f5dd" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="58" y="39" font-size="18" font-weight="700" fill="#ffffff">Online Storefront</text>
+    <text x="22" y="72" font-size="13.5" fill="#cbd5e1">• Vehicle &amp; Part Number Search</text>
+    <text x="22" y="95" font-size="13.5" fill="#cbd5e1">• Live Stock &amp; Order Tracking</text>
+    <text x="22" y="118" font-size="13.5" fill="#7ff7e4">• .lk Domain + Custom UI</text>
+  </g>
+
+  <!-- Node 2: Cloud Core -->
+  <g transform="translate(438, 62)">
+    <rect class="glowBox2" width="324" height="148" rx="14" fill="url(#cardGrad)" stroke="#77caff" stroke-width="1.8"/>
+    <circle cx="32" cy="34" r="14" fill="#152b54" stroke="#77caff" stroke-width="1.5"/>
+    <circle cx="32" cy="34" r="5" fill="#77caff"/>
+    <text x="58" y="39" font-size="18" font-weight="700" fill="#ffffff">Cloud Inventory Engine</text>
+    <text x="22" y="72" font-size="13.5" fill="#cbd5e1">• Firebase / Supabase / MySQL Sync</text>
+    <text x="22" y="95" font-size="13.5" fill="#cbd5e1">• Windows &amp; Linux VPS Hosting</text>
+    <text x="22" y="118" font-size="13.5" fill="#9fdcff">• Unified Stock &amp; Invoice API</text>
+  </g>
+
+  <!-- Node 3: Shop Counter -->
+  <g transform="translate(860, 62)">
+    <rect class="glowBox3" width="300" height="148" rx="14" fill="url(#cardGrad)" stroke="#bd98ff" stroke-width="1.8"/>
+    <circle cx="32" cy="34" r="14" fill="#2c1d52" stroke="#bd98ff" stroke-width="1.5"/>
+    <rect x="26" y="28" width="12" height="12" rx="2" fill="none" stroke="#bd98ff" stroke-width="1.8"/>
+    <text x="58" y="39" font-size="18" font-weight="700" fill="#ffffff">Shop Counter POS</text>
+    <text x="22" y="72" font-size="13.5" fill="#cbd5e1">• C# / Web Fast Counter Billing</text>
+    <text x="22" y="95" font-size="13.5" fill="#cbd5e1">• Thermal Printer &amp; Discounts</text>
+    <text x="22" y="118" font-size="13.5" fill="#d8c3ff">• On-site Setup &amp; Staff Training</text>
+  </g>
+</svg>

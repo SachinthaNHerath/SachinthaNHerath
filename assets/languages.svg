@@ -1,1 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="202" viewBox="0 0 1200 202" font-family="Segoe UI,Arial,sans-serif" fill="#fff"><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}@media(prefers-reduced-motion:reduce){#cursor{display:none}}</style><defs><linearGradient id="base" x2="1" y2=".35"><stop stop-color="#080e23"/><stop offset=".57" stop-color="#141735"/><stop offset="1" stop-color="#27154d"/></linearGradient><linearGradient id="ice"><stop stop-color="#48f5dd"/><stop offset=".5" stop-color="#77caff"/><stop offset="1" stop-color="#bd98ff"/></linearGradient><radialGradient id="aura"><stop stop-color="#8154fa" stop-opacity=".65"/><stop offset="1" stop-color="#7434ee" stop-opacity="0"/></radialGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe0b3"/><stop offset=".46" stop-color="#ff7699"/><stop offset="1" stop-color="#913ae3"/></linearGradient></defs><rect width="1200" height="202" rx="18" fill="url(#base)"/><text x="40" y="48" font-size="24" letter-spacing="3" font-weight="600" fill="#c5dcff">SOURCE FILES</text><text x="1160" y="48" text-anchor="end" font-size="24" fill="#b5c4dd">501 files · 4 projects</text><rect x="40" y="72" width="1003.9880239520958" height="20" rx="3" fill="#52e5cb"/><circle cx="47" cy="132" r="7" fill="#52e5cb"/><text x="64" y="141" font-size="25">TypeScript</text><text x="63" y="179" font-size="29" fill="#52e5cb" font-weight="700">89.8%</text><rect x="1045.9880239520958" y="72" width="74.00798403193613" height="20" rx="3" fill="#bb90ff"/><circle cx="321" cy="132" r="7" fill="#bb90ff"/><text x="338" y="141" font-size="25">SQL</text><text x="337" y="179" font-size="29" fill="#bb90ff" font-weight="700">6.8%</text><rect x="1121.9960079840318" y="72" width="13.648702594810379" height="20" rx="3" fill="#66bfff"/><circle cx="507" cy="132" r="7" fill="#66bfff"/><text x="524" y="141" font-size="25">CSS</text><text x="523" y="179" font-size="29" fill="#66bfff" font-weight="700">1.4%</text><rect x="1137.6447105788423" y="72" width="13.648702594810379" height="20" rx="3" fill="#ffce6b"/><circle cx="691" cy="132" r="7" fill="#ffce6b"/><text x="708" y="141" font-size="25">JavaScript</text><text x="707" y="179" font-size="29" fill="#ffce6b" font-weight="700">1.4%</text><rect x="1153.2934131736527" y="72" width="4.706586826347305" height="20" rx="3" fill="#ff859c"/><circle cx="960" cy="132" r="7" fill="#ff859c"/><text x="977" y="141" font-size="25">HTML</text><text x="976" y="179" font-size="29" fill="#ff859c" font-weight="700">0.6%</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" font-family="Segoe UI,Arial,sans-serif" fill="#fff">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#080e23"/>
+      <stop offset="55%" stop-color="#131736"/>
+      <stop offset="100%" stop-color="#26144c"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="40" y="74" width="1120" height="22" rx="11"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes sweepBar { 0% { transform: translateX(-240px); } 100% { transform: translateX(1200px); } }
+    @keyframes dotPulse { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+    #barGlow { animation: sweepBar 3.2s linear infinite; }
+    .langDot { animation: dotPulse 2.4s ease-in-out infinite; }
+    @media(prefers-reduced-motion:reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="236" rx="18" fill="url(#base)" stroke="#2b3d70" stroke-width="1.5"/>
+  <text x="40" y="48" font-size="18" letter-spacing="2.8" font-weight="700" fill="#c5dcff">WEB CODEBASE BREAKDOWN</text>
+  <text x="1160" y="48" text-anchor="end" font-size="17" font-weight="600" fill="#7ff7e4">501+ Source Files · KeyAppix, Sanaya, BoxFlix, BeatXone &amp; POS</text>
+
+  <g clip-path="url(#barClip)">
+    <rect x="40" y="74" width="1004" height="22" fill="#52e5cb"/>
+    <rect x="1046" y="74" width="76" height="22" fill="#bb90ff"/>
+    <rect x="1124" y="74" width="15" height="22" fill="#66bfff"/>
+    <rect x="1141" y="74" width="15" height="22" fill="#ffce6b"/>
+    <rect x="1158" y="74" width="8" height="22" fill="#ff859c"/>
+    <rect id="barGlow" x="40" y="74" width="180" height="22" fill="url(#shimmer)"/>
+  </g>
+
+  <g transform="translate(0, 8)">
+    <circle class="langDot" cx="48" cy="134" r="7" fill="#52e5cb"/>
+    <text x="64" y="141" font-size="22" fill="#e2e8f0">TypeScript</text>
+    <text x="64" y="176" font-size="28" fill="#52e5cb" font-weight="700">89.8%</text>
+
+    <circle class="langDot" cx="315" cy="134" r="7" fill="#bb90ff" style="animation-delay:0.4s"/>
+    <text x="331" y="141" font-size="22" fill="#e2e8f0">SQL</text>
+    <text x="331" y="176" font-size="28" fill="#bb90ff" font-weight="700">6.8%</text>
+
+    <circle class="langDot" cx="505" cy="134" r="7" fill="#66bfff" style="animation-delay:0.8s"/>
+    <text x="521" y="141" font-size="22" fill="#e2e8f0">CSS</text>
+    <text x="521" y="176" font-size="28" fill="#66bfff" font-weight="700">1.4%</text>
+
+    <circle class="langDot" cx="695" cy="134" r="7" fill="#ffce6b" style="animation-delay:1.2s"/>
+    <text x="711" y="141" font-size="22" fill="#e2e8f0">JavaScript</text>
+    <text x="711" y="176" font-size="28" fill="#ffce6b" font-weight="700">1.4%</text>
+
+    <circle class="langDot" cx="955" cy="134" r="7" fill="#ff859c" style="animation-delay:1.6s"/>
+    <text x="971" y="141" font-size="22" fill="#e2e8f0">HTML</text>
+    <text x="971" y="176" font-size="28" fill="#ff859c" font-weight="700">0.6%</text>
+  </g>
+</svg>
