@@ -5,7 +5,7 @@
 <br/>
 
 [![Email](https://img.shields.io/badge/Email-sachintha1834%40gmail.com-48f5dd?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
-[![NagaByte Demo](https://img.shields.io/badge/NagaByte%20Demo-Live%20VPS%20Preview-77caff?style=for-the-badge&logo=vercel&logoColor=080e23&labelColor=0d1633)](http://178.128.122.67:3005/)
+[![Website](https://img.shields.io/badge/Website-NagaByte%20↗-77caff?style=for-the-badge&logo=vercel&logoColor=080e23&labelColor=0d1633)](http://178.128.122.67:3005/)
 [![Location](https://img.shields.io/badge/Kandy-Sri%20Lanka-bd98ff?style=for-the-badge&logo=googlemaps&logoColor=080e23&labelColor=0d1633)](#nagabyte-technologies)
 [![Availability](https://img.shields.io/badge/Open%20To-IT%20%7C%20POS%20%7C%20Web%20Roles-ff7699?style=for-the-badge&logo=briefcase&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
 
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-[![Visit Ranasinghe Motors](https://img.shields.io/badge/Visit%20Live%20Site-ranasinghemotors.lk%20↗-48f5dd?style=for-the-badge&labelColor=0d1633)](https://ranasinghemotors.lk/)
+[![Visit Ranasinghe Motors](https://img.shields.io/badge/Visit%20Website-ranasinghemotors.lk%20↗-48f5dd?style=for-the-badge&labelColor=0d1633)](https://ranasinghemotors.lk/)
 
 </div>
 
@@ -46,13 +46,13 @@
 
 <div align="center">
 
-[![Launch NagaByte VPS Demo](https://img.shields.io/badge/Launch%20Live%20Demo-178.128.122.67%3A3005%20↗-77caff?style=for-the-badge&labelColor=0d1633)](http://178.128.122.67:3005/)
+[![Visit NagaByte Website](https://img.shields.io/badge/Website-NagaByte%20Technologies%20↗-77caff?style=for-the-badge&labelColor=0d1633)](http://178.128.122.67:3005/)
 
 </div>
 
 ![Animated Section Divider](assets/divider.svg)
 
-## 🌐 Web & Automation Projects
+## 🌐 Web, Open-Source & Automation Projects
 
 ![KeyAppix Banner](assets/card-keyappix.svg)
 
@@ -62,7 +62,7 @@
 
 <div align="center">
 
-[![Visit KeyAppix](https://img.shields.io/badge/Visit%20Marketplace-keyappix.store%20↗-bd98ff?style=for-the-badge&labelColor=0d1633)](https://keyappix.store/)
+[![Visit KeyAppix](https://img.shields.io/badge/Visit%20Website-keyappix.store%20↗-bd98ff?style=for-the-badge&labelColor=0d1633)](https://keyappix.store/)
 
 </div>
 
@@ -76,7 +76,8 @@
 
 <div align="center">
 
-[![Visit BoxFlix Cloud](https://img.shields.io/badge/Visit%20Platform-boxflix.cloud%20↗-ff7699?style=for-the-badge&labelColor=0d1633)](https://boxflix.cloud/)
+[![Visit BoxFlix Cloud](https://img.shields.io/badge/Visit%20Website-boxflix.cloud%20↗-ff7699?style=for-the-badge&labelColor=0d1633)](https://boxflix.cloud/)
+[![BoxFlix Source Code](https://img.shields.io/badge/Source%20Code-GitHub%20Repo%20↗-48f5dd?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1633)](https://github.com/SachinthaNHerath/boxflix-cloud)
 
 </div>
 
@@ -85,6 +86,22 @@
 ![Bill's Successful Banner](assets/card-bills.svg)
 
 ![Bill's Successful Animated Dashboard](assets/bills-bot.svg)
+
+<div align="center">
+
+[![Bills Dashboard Source Code](https://img.shields.io/badge/Source%20Code-GitHub%20Repo%20↗-48f5dd?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1633)](https://github.com/SachinthaNHerath/bills-successful-dashboard)
+
+</div>
+
+<br/>
+
+![Discord AI Bot Banner](assets/card-discord-ai.svg)
+
+<div align="center">
+
+[![Discord AI Bot Source Code](https://img.shields.io/badge/Source%20Code-GitHub%20Repo%20↗-77caff?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1633)](https://github.com/SachinthaNHerath/discord-ai-bot-sl)
+
+</div>
 
 <br/>
 
@@ -119,13 +136,25 @@
 
 ![Animated Section Divider](assets/divider.svg)
 
+## 🐍 Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SachinthaNHerath/SachinthaNHerath/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SachinthaNHerath/SachinthaNHerath/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/SachinthaNHerath/SachinthaNHerath/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+![Animated Section Divider](assets/divider.svg)
+
 ## 🏢 NagaByte Technologies
 
 ![NagaByte Technologies Showcase](assets/nagabyte-card.svg)
 
 <div align="center">
 
-[![Explore NagaByte Demo](https://img.shields.io/badge/Explore%20NagaByte%20Web%20Demo-178.128.122.67%3A3005%20↗-48f5dd?style=for-the-badge&labelColor=0d1633)](http://178.128.122.67:3005/)
+[![Visit NagaByte Website](https://img.shields.io/badge/Website-NagaByte%20↗-48f5dd?style=for-the-badge&labelColor=0d1633)](http://178.128.122.67:3005/)
 [![Contact Sachintha](https://img.shields.io/badge/Contact-sachintha1834%40gmail.com-bd98ff?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
 
 <br/>
