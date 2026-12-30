@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" font-family="Segoe UI,Arial,sans-serif">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#080e23"/>
+      <stop offset="55%" stop-color="#121838"/>
+      <stop offset="100%" stop-color="#221447"/>
+    </linearGradient>
+    <linearGradient id="pshimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#77caff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#77caff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#bd98ff" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pdot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes ptagGlow { 0%,100% { opacity: 0.85; } 50% { opacity: 1; } }
+    .pdot { animation: pdot 1.8s ease-in-out infinite; }
+    .ptag { animation: ptagGlow 3s ease-in-out infinite; }
+    @media(prefers-reduced-motion:reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1200" height="148" rx="16" fill="url(#pbg)" stroke="url(#pshimmer)" stroke-width="1.6"/>
+  <rect x="0" y="18" width="5" height="112" rx="2.5" fill="#77caff"/>
+
+  <text x="36" y="40" font-size="24" font-weight="800" fill="#ffffff">NagaByte Technologies · Business Portal &amp; Interactive POS Demo</text>
+
+  <g transform="translate(1000.4, 18)">
+    <rect width="163.6" height="28" rx="14" fill="#102544" stroke="#77caff" stroke-width="1.2"/>
+    <circle class="pdot" cx="16" cy="14" r="4.5" fill="#77caff"/>
+    <text x="92.8" y="19" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#77caff">LIVE VPS DEMO</text>
+  </g>
+
+  <text x="36" y="66" font-size="14.5" fill="#cbd5e1">Self-built business showcase with an interactive checkout simulator where shop owners test POS billing and request quotes.</text>
+  <text x="36" y="87" font-size="14.5" fill="#9fb4db">Currently running on my personal Linux VPS (http://178.128.122.67:3005/) ahead of custom .lk domain launch.</text>
+
+  <g transform="translate(36, 102)"><g class="ptag" style="animation-delay:0.0s"><rect width="210" height="28" rx="14" fill="#122142" stroke="#77caff" stroke-width="1.1" stroke-opacity="0.75"/><text x="105.0" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">Interactive POS Demo</text></g></g><g transform="translate(256, 102)"><g class="ptag" style="animation-delay:0.22s"><rect width="120" height="28" rx="14" fill="#122142" stroke="#77caff" stroke-width="1.1" stroke-opacity="0.75"/><text x="60.0" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">VPS Hosted</text></g></g><g transform="translate(386, 102)"><g class="ptag" style="animation-delay:0.44s"><rect width="147" height="28" rx="14" fill="#122142" stroke="#77caff" stroke-width="1.1" stroke-opacity="0.75"/><text x="73.5" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">Quote Builder</text></g></g><g transform="translate(543, 102)"><g class="ptag" style="animation-delay:0.66s"><rect width="183" height="28" rx="14" fill="#122142" stroke="#77caff" stroke-width="1.1" stroke-opacity="0.75"/><text x="91.5" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">Sri Lankan Retail</text></g></g>
+</svg>

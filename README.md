@@ -5,167 +5,130 @@
 <br/>
 
 [![Email](https://img.shields.io/badge/Email-sachintha1834%40gmail.com-48f5dd?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
-[![Location](https://img.shields.io/badge/Kandy-Sri%20Lanka-77caff?style=for-the-badge&logo=googlemaps&logoColor=080e23&labelColor=0d1633)](#nagabyte-technologies)
-[![Venture](https://img.shields.io/badge/Founder-NagaByte%20Technologies-bd98ff?style=for-the-badge&logo=rocket&logoColor=080e23&labelColor=0d1633)](#nagabyte-technologies)
+[![NagaByte Demo](https://img.shields.io/badge/NagaByte%20Demo-Live%20VPS%20Preview-77caff?style=for-the-badge&logo=vercel&logoColor=080e23&labelColor=0d1633)](http://178.128.122.67:3005/)
+[![Location](https://img.shields.io/badge/Kandy-Sri%20Lanka-bd98ff?style=for-the-badge&logo=googlemaps&logoColor=080e23&labelColor=0d1633)](#nagabyte-technologies)
 [![Availability](https://img.shields.io/badge/Open%20To-IT%20%7C%20POS%20%7C%20Web%20Roles-ff7699?style=for-the-badge&logo=briefcase&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
 
 </div>
 
----
+<br/>
 
 ![Developer Profile Terminal](assets/terminal.svg)
 
 ![Animated Section Divider](assets/divider.svg)
 
-## 🚀 Featured Work · Ranasinghe Motors (`ranasinghemotors.lk`)
+## 🚀 Featured Production Work · Ranasinghe Motors
 
-For a three-wheeler spare parts business in Mahiyanganaya, I connected an **online spare parts store** directly to the **counter POS & inventory system** — taking the project from software build and `.lk` domain setup to **on-site thermal printer installation and staff training**.
+![Ranasinghe Motors Banner](assets/card-ranasinghe.svg)
 
 ![NagaByte Live Retail Sync Architecture](assets/nagabyte-flow.svg)
 
-<table>
-<tr>
-<td width="54%" align="center" valign="middle">
-<img width="100%" src="assets/ranasinghe-pos.jpg" alt="Stock counts, parts catalogue and payment controls at the sales counter"/>
-</td>
-<td width="46%" valign="middle">
-<h3>🧾 Point of Sale &amp; Inventory</h3>
-<p>Staff check live stock, add parts to an invoice, apply discounts, and record full or partial payments without leaving the billing screen.</p>
-<p>I set up the POS counter hardware and thermal printer on site, then trained shop staff on daily billing workflows.</p>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/ranasinghe-pos.jpg" width="49%" alt="Ranasinghe Motors POS billing screen and spare parts catalogue"/>
+  <a href="https://ranasinghemotors.lk/"><img src="assets/motors.webp" width="49%" alt="Ranasinghe Motors online spare parts storefront"/></a>
+</p>
 
-<table>
-<tr>
-<td width="46%" valign="middle">
-<h3>🛒 Online Spare Parts Store</h3>
-<p>Customers filter the catalogue by vehicle model or search by part number, check live stock availability, place delivery orders, and track shipments online.</p>
-<p>Configured the <code>.lk</code> domain and linked storefronts directly to the counter database.</p>
-<a href="https://ranasinghemotors.lk/"><strong>Visit Live Website ↗</strong></a>
-</td>
-<td width="54%" align="center" valign="middle">
-<a href="https://ranasinghemotors.lk/"><img width="100%" src="assets/motors.webp" alt="Storefront and vehicle compatibility selector"/></a>
-</td>
-</tr>
-</table>
+<div align="center">
+
+[![Visit Ranasinghe Motors](https://img.shields.io/badge/Visit%20Live%20Site-ranasinghemotors.lk%20↗-48f5dd?style=for-the-badge&labelColor=0d1633)](https://ranasinghemotors.lk/)
+
+</div>
 
 ![Animated Section Divider](assets/divider.svg)
 
-## 🌐 Web &amp; Automation Projects
+## ⚡ NagaByte Website & Interactive POS Demo
 
-<table>
-<tr>
-<td width="54%" align="center" valign="middle">
-<a href="https://keyappix.store/"><img width="100%" src="assets/key.webp" alt="KeyAppix marketplace search and buyer information"/></a>
-</td>
-<td width="46%" valign="middle">
-<h3>🎮 KeyAppix · Digital Marketplace</h3>
-<p>Digital storefront for game keys, gift cards, and software licences with instant search, buyer protection flow, order tracking, and automated post-verification delivery.</p>
-<a href="https://keyappix.store/"><strong>Visit Live Website ↗</strong></a>
-</td>
-</tr>
-</table>
+![NagaByte Website Banner](assets/card-nagabyte-web.svg)
 
-<table>
-<tr>
-<td width="46%" valign="middle">
-<h3>🏰 Sanaya Mansion · Venue Showcase</h3>
-<p>Interactive hospitality showcase where couples compare Silver and Gold wedding menus, verify guest capacities, explore package details, and browse venue galleries.</p>
-</td>
-<td width="54%" align="center" valign="middle">
-<img width="100%" src="assets/venue.webp" alt="Animated showcase of the Sanaya Mansion website and wedding packages"/>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="http://178.128.122.67:3005/"><img src="assets/naga.webp" width="90%" alt="NagaByte interactive POS demo and business website"/></a>
+</p>
 
-<table>
-<tr>
-<td width="54%" align="center" valign="middle">
-<a href="https://boxflix.cloud/"><img width="100%" src="assets/boxflix.jpg" alt="BoxFlix streaming catalogue and player"/></a>
-</td>
-<td width="46%" valign="middle">
-<h3>🎬 BoxFlix Cloud · Streaming Catalogue</h3>
-<p>Full-stack TypeScript/React streaming catalogue separating movies, TV series, and anime with Sri Lanka trending highlights, fast search, and personal watchlists.</p>
-<a href="https://boxflix.cloud/"><strong>Visit Live Website ↗</strong></a>
-</td>
-</tr>
-</table>
+<div align="center">
 
-<table>
-<tr>
-<td width="46%" valign="middle">
-<h3>🎵 BeatXone · Music Web App</h3>
-<p>Interactive track search, playlists, and recently played history built with React Router—keeping user profiles synced behind sign-in while playback controls stay accessible.</p>
-</td>
-<td width="54%" align="center" valign="middle">
-<img width="100%" src="assets/beatxone.svg" alt="Animated illustration of the BeatXone music player"/>
-</td>
-</tr>
-</table>
+[![Launch NagaByte VPS Demo](https://img.shields.io/badge/Launch%20Live%20Demo-178.128.122.67%3A3005%20↗-77caff?style=for-the-badge&labelColor=0d1633)](http://178.128.122.67:3005/)
 
-<table>
-<tr>
-<td width="54%" align="center" valign="middle">
-<img width="100%" src="assets/bills-bot.svg" alt="Animated dashboard for Bill's Successful Telegram Automation"/>
-</td>
-<td width="46%" valign="middle">
-<h3>🤖 Bill&apos;s Successful · Telegram Bot Dashboard</h3>
-<p>Real-time PWA automation dashboard built with React, TypeScript, Supabase, and Recharts for tracking Water Bill &amp; Hutch Reload Telegram bot transactions and verification logs.</p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="46%" valign="middle">
-<h3>⚡ NagaByte Interactive POS Demo</h3>
-<p>Live interactive checkout demo allowing shop owners to test adding spare parts, calculating totals, comparing POS hardware bundles, and requesting a custom quotation.</p>
-</td>
-<td width="54%" align="center" valign="middle">
-<img width="100%" src="assets/naga.webp" alt="Interactive POS demo adding brake pads to a sample bill"/>
-</td>
-</tr>
-</table>
-
-<sub>AI-assisted development workflows (including Lovable) were used to accelerate UI scaffolding on KeyAppix, Sanaya Mansion, BoxFlix Cloud, BeatXone, and Bill&apos;s Successful.</sub>
+</div>
 
 ![Animated Section Divider](assets/divider.svg)
 
-## 🛠️ Technical Skills &amp; Stack
+## 🌐 Web & Automation Projects
+
+![KeyAppix Banner](assets/card-keyappix.svg)
+
+<p align="center">
+  <a href="https://keyappix.store/"><img src="assets/key.webp" width="90%" alt="KeyAppix digital marketplace search and buyer protection"/></a>
+</p>
+
+<div align="center">
+
+[![Visit KeyAppix](https://img.shields.io/badge/Visit%20Marketplace-keyappix.store%20↗-bd98ff?style=for-the-badge&labelColor=0d1633)](https://keyappix.store/)
+
+</div>
+
+<br/>
+
+![BoxFlix Banner](assets/card-boxflix.svg)
+
+<p align="center">
+  <a href="https://boxflix.cloud/"><img src="assets/boxflix.jpg" width="90%" alt="BoxFlix Cloud streaming catalogue and player"/></a>
+</p>
+
+<div align="center">
+
+[![Visit BoxFlix Cloud](https://img.shields.io/badge/Visit%20Platform-boxflix.cloud%20↗-ff7699?style=for-the-badge&labelColor=0d1633)](https://boxflix.cloud/)
+
+</div>
+
+<br/>
+
+![Bill's Successful Banner](assets/card-bills.svg)
+
+![Bill's Successful Animated Dashboard](assets/bills-bot.svg)
+
+<br/>
+
+![BeatXone Banner](assets/card-beatxone.svg)
+
+![BeatXone Animated Player](assets/beatxone.svg)
+
+<br/>
+
+![Sanaya Mansion Banner](assets/card-sanaya.svg)
+
+<p align="center">
+  <img src="assets/venue.webp" width="90%" alt="Sanaya Mansion wedding venue showcase and package comparison"/>
+</p>
+
+<p align="center"><sub>AI-assisted workflows (including Lovable) accelerated UI scaffolding on KeyAppix, BoxFlix Cloud, Bill&apos;s Successful, BeatXone &amp; Sanaya Mansion.</sub></p>
+
+![Animated Section Divider](assets/divider.svg)
+
+## 🛠️ Technical Skills & Stack
 
 ![Animated Tech Stack Matrix](assets/tools.svg)
 
 <br/>
 
-| Domain | Practical Experience |
-| :--- | :--- |
-| **Software &amp; Web** | C#, HTML5, TypeScript, WordPress, Firebase, Supabase &amp; basic MySQL |
-| **Deployment &amp; OS** | Windows &amp; Linux VPS hosting, `.lk` domain configuration &amp; OS troubleshooting |
-| **Retail &amp; Hardware** | POS terminals, thermal receipt printers, CCTV setup &amp; on-site staff training |
-| **Currently Learning** | React, Python &amp; Japanese Language *(Datatech Lanka)* |
-
 ![Animated Codebase Language Breakdown](assets/languages.svg)
+
+- **Software & Web:** C#, HTML5, TypeScript, WordPress, Firebase, Supabase &amp; basic MySQL
+- **Deployment & OS:** Windows &amp; Linux VPS hosting, `.lk` domain setup &amp; troubleshooting
+- **Retail & Hardware:** POS terminals, thermal receipt printers, CCTV setup &amp; on-site staff training
+- **Currently Learning:** React, Python &amp; Japanese Language *(Datatech Lanka)*
 
 ![Animated Section Divider](assets/divider.svg)
 
 ## 🏢 NagaByte Technologies
 
-<table>
-<tr>
-<td width="46%" align="center" valign="middle">
-<img width="100%" src="assets/nagabyte.jpg" alt="NagaByte Technologies · Software, billing, point of sale and business automation"/>
-</td>
-<td width="54%" valign="middle">
-<h3>Connecting Online Commerce &amp; Counter Operations</h3>
-<p>I founded <strong>NagaByte Technologies</strong> in Kandy, working with a project partner to deliver practical <strong>POS systems, inventory tools, websites, and automation</strong> for Sri Lankan businesses.</p>
-<p>We walk through real counter workflows with shop owners, install equipment on site, train staff on live transactions, and provide ongoing technical support.</p>
-<p><strong>Availability:</strong> Open to full-time junior software, web, IT support, or POS technician roles around Kandy (Monday–Saturday; Sundays reserved for Japanese classes).</p>
-</td>
-</tr>
-</table>
+![NagaByte Technologies Showcase](assets/nagabyte-card.svg)
 
 <div align="center">
+
+[![Explore NagaByte Demo](https://img.shields.io/badge/Explore%20NagaByte%20Web%20Demo-178.128.122.67%3A3005%20↗-48f5dd?style=for-the-badge&labelColor=0d1633)](http://178.128.122.67:3005/)
+[![Contact Sachintha](https://img.shields.io/badge/Contact-sachintha1834%40gmail.com-bd98ff?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
+
+<br/>
 
 ![Footer Banner](assets/footer.svg)
 
