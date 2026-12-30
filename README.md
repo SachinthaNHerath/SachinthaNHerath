@@ -4,7 +4,7 @@
 
 I’m the founder of **NagaByte Technologies**, a two-person team in Kandy, Sri Lanka. I build business websites and point-of-sale systems. I also install the hardware and train the people who use it.
 
-**I’m looking for a junior software or web development role around Kandy.** [Email me at NagaByte](mailto:nagabytelk@gmail.com)
+**I’m looking for a junior software or web development role around Kandy.** [Email me](mailto:sachintha1834@gmail.com)
 
 ## Featured work · Ranasinghe Motors
 
@@ -19,15 +19,35 @@ A three-wheeler parts shop in Mahiyanganaya needed to handle online orders along
 
 ## Web projects
 
-| [KeyAppix ↗](https://keyappix.store/) | Sanaya Mansion |
-| --- | --- |
-| [![KeyAppix on desktop and mobile](assets/keyappix.jpg)](https://keyappix.store/) | ![Sanaya Mansion wedding venue](assets/sanaya.png) |
-| Shoppers can browse game keys, gift cards and software, then receive digital purchases automatically. | Couples can explore the wedding venue in a photo gallery and contact the hotel about an event. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://keyappix.store/"><img width="100%" src="assets/keyappix.jpg" alt="KeyAppix marketplace"></a>
+<h3><a href="https://keyappix.store/">KeyAppix ↗</a></h3>
+<p>Shoppers can browse game keys, gift cards and software, then receive digital purchases automatically.</p>
+</td>
+<td width="50%" valign="top">
+<img width="100%" src="assets/sanaya.png" alt="Sanaya Mansion wedding venue">
+<h3>Sanaya Mansion</h3>
+<p>Couples can explore the venue in a photo gallery and contact the hotel about an event.</p>
+</td>
+</tr>
+</table>
 
-| [BoxFlix Cloud ↗](https://boxflix.cloud/) | BeatXone |
-| --- | --- |
-| [![BoxFlix catalogue and video player](assets/boxflix.jpg)](https://boxflix.cloud/) | ![Music app sign-in screen showing the Lovable Music label](assets/beatxone.png) |
-| Viewers can search for films and series, save a watchlist and stream video. | Listeners can sign in, manage a profile and access playlists. React Router restricts these pages to signed-in users. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://boxflix.cloud/"><img width="100%" src="assets/boxflix.jpg" alt="BoxFlix Cloud streaming platform"></a>
+<h3><a href="https://boxflix.cloud/">BoxFlix Cloud ↗</a></h3>
+<p>Viewers can search for films and series, save a watchlist and stream video.</p>
+</td>
+<td width="50%" valign="top">
+<img width="100%" src="assets/beatxone.svg" alt="BeatXone music player illustration">
+<h3>BeatXone</h3>
+<p>Listeners can search for tracks, build playlists and revisit recently played music.</p>
+</td>
+</tr>
+</table>
 
 I used Lovable for AI-assisted development on these four projects. Sanaya Mansion and BeatXone use React and TypeScript.
 
@@ -46,6 +66,12 @@ I built our company website so shop owners can try a checkout before booking a d
 - **On-site support** · POS terminals, thermal printers and staff training
 - **Currently learning** · React and Python
 
+### Language breakdown
+
+![TypeScript 89.8%, SQL 6.8%, CSS 1.4%, JavaScript 1.4%, HTML 0.6%](assets/languages.svg)
+
+Share of source files in KeyAppix, Sanaya Mansion, BoxFlix and BeatXone. TypeScript includes TSX.
+
 ## Get in touch
 
-For junior developer opportunities or questions about my work, email [nagabytelk@gmail.com](mailto:nagabytelk@gmail.com).
+For junior developer opportunities or questions about my work, email [sachintha1834@gmail.com](mailto:sachintha1834@gmail.com).
