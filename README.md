@@ -114,10 +114,8 @@
 ![Sanaya Mansion Banner](assets/card-sanaya.svg)
 
 <p align="center">
-  <img src="assets/venue.webp" width="90%" alt="Sanaya Mansion wedding venue showcase and package comparison"/>
+  <img src="assets/venue.webp" width="90%" alt="Sanaya Mansion hotel and wedding venue website"/>
 </p>
-
-<p align="center"><sub>AI-assisted workflows (including Lovable) accelerated UI scaffolding on KeyAppix, BoxFlix Cloud, Bill&apos;s Successful, BeatXone &amp; Sanaya Mansion.</sub></p>
 
 ![Animated Section Divider](assets/divider.svg)
 
