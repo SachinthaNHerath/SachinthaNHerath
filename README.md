@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-sachintha1834%40gmail.com-48f5dd?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
-[![Website](https://img.shields.io/badge/Website-NagaByte%20↗-77caff?style=for-the-badge&logo=vercel&logoColor=080e23&labelColor=0d1633)](http://178.128.122.67:3005/)
-[![Location](https://img.shields.io/badge/Kandy-Sri%20Lanka-bd98ff?style=for-the-badge&logo=googlemaps&logoColor=080e23&labelColor=0d1633)](#nagabyte-technologies)
-[![Availability](https://img.shields.io/badge/Open%20To-IT%20%7C%20POS%20%7C%20Web%20Roles-ff7699?style=for-the-badge&logo=briefcase&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sachinthanherath.github.io%20↗-48f5dd?style=for-the-badge&logo=vercel&logoColor=080e23&labelColor=0d1633)](https://sachinthanherath.github.io/)
+[![Website](https://img.shields.io/badge/Website-NagaByte%20↗-77caff?style=for-the-badge&logo=googlechrome&logoColor=080e23&labelColor=0d1633)](http://178.128.122.67:3005/)
+[![Email](https://img.shields.io/badge/Email-sachintha1834%40gmail.com-bd98ff?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
+[![Location](https://img.shields.io/badge/Kandy-Sri%20Lanka-ff7699?style=for-the-badge&logo=googlemaps&logoColor=080e23&labelColor=0d1633)](#nagabyte-technologies)
 
 </div>
 
@@ -152,8 +152,10 @@
 
 <div align="center">
 
+[![Portfolio Website](https://img.shields.io/badge/Live%20Portfolio-sachinthanherath.github.io%20↗-bd98ff?style=for-the-badge&labelColor=0d1633)](https://sachinthanherath.github.io/)
+[![Portfolio Repo](https://img.shields.io/badge/Portfolio%20Repo-SachinthaNHerath.github.io%20↗-77caff?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1633)](https://github.com/SachinthaNHerath/SachinthaNHerath.github.io)
 [![Visit NagaByte Website](https://img.shields.io/badge/Website-NagaByte%20↗-48f5dd?style=for-the-badge&labelColor=0d1633)](http://178.128.122.67:3005/)
-[![Contact Sachintha](https://img.shields.io/badge/Contact-sachintha1834%40gmail.com-bd98ff?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
+[![Contact Sachintha](https://img.shields.io/badge/Contact-sachintha1834%40gmail.com-ff7699?style=for-the-badge&logo=gmail&logoColor=080e23&labelColor=0d1633)](mailto:sachintha1834@gmail.com)
 
 <br/>
 
